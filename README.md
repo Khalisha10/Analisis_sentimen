@@ -3,8 +3,6 @@
 
 Proyek ini merupakan implementasi *Machine Learning* untuk melakukan Analisis Sentimen pada teks berbahasa Indonesia. Model ini mengklasifikasikan data teks ke dalam tiga kategori sentimen: **Positif**, **Netral**, dan **Negatif**.
 
-Proyek ini dikembangkan sebagai bagian dari **Cohort Coding Camp 2026 - AI Engineer Path, Dicoding Indonesia**.
-
 ## 📌 Alur Kerja dan Fitur Utama
 
 1. **Exploratory Data Analysis (EDA)**
