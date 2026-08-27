@@ -38,4 +38,4 @@ Proyek ini dikembangkan sebagai bagian dari **Cohort Coding Camp 2026 - AI Engin
 
 1. Lakukan *clone* pada repositori ini:
    ```bash
-   git clone [https://github.com/khalisha10/](https://github.com/khalisha10/)[nama-repo-kamu].git
+   git clone [https://github.com/khalisha10/Analisis_sentimen.git](https://github.com/khalisha10/Analisis_sentimen.git)
